@@ -38,6 +38,8 @@ house-price-predictor/
 └── notebooks/
     └── house_price_prediction.ipynb
 
+Note: The structure above is illustrative. Adjust it to match the actual repository files.
+
 
 📊 Dataset
 
