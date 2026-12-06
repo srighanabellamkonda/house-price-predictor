@@ -1,12 +1,12 @@
-## 🏠 California House Price Prediction
+# 🏠 California House Price Prediction
 
 An end-to-end Machine Learning regression project focused on predicting median house values across California districts. The project covers exploratory data analysis (EDA), correlation and distribution visualization, leak-free preprocessing pipelines, multi-model benchmarking, and feature importance analysis.
 
-📌 Project Overview
+## 📌 Project Overview
 
 Accurately estimating real estate values requires modeling non-linear relationships between location, neighborhood demographics, and property characteristics. This project compares linear and ensemble regression algorithms to predict median district housing prices (`MedHouseVal`) using Scikit-learn.
 
-🚀 Features
+## 🚀 Features
 
 - Automated dataset loading via Scikit-learn (`fetch_california_housing`)
 - Exploratory Data Analysis (EDA) with correlation heatmaps and income-vs-price scatter plots
@@ -19,7 +19,7 @@ Accurately estimating real estate values requires modeling non-linear relationsh
 - Evaluation using **MAE**, **RMSE**, and **$R^2$ Score**
 - Actual vs. Predicted visualization and feature importance ranking
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Python 3
 - NumPy & Pandas
@@ -38,10 +38,8 @@ house-price-predictor/
 └── notebooks/
     └── house_price_prediction.ipynb
 
-Note: The structure above is illustrative. Adjust it to match the actual repository files.
-
-
-📊 Dataset
+```
+## 📊 Dataset
 
 This project uses the California Housing Dataset built into Scikit-learn (derived from the 1990 U.S. Census):
 
@@ -52,7 +50,7 @@ Input Features (8): MedInc (median income), HouseAge, AveRooms, AveBedrms, Popul
 Target Variable (MedHouseVal): Median house value in units of $100,000 (capped at 5.0)
 
 
-⚙️ Installation and Setup
+## ⚙️ Installation and Setup
 
    1.Clone the Repository
 
@@ -77,7 +75,7 @@ pip install -r requirements.txt
 jupyter notebook
 Open notebooks/house_price_prediction.ipynb and run all cells sequentially.
 
-📈 Model Evaluation
+## 📈 Model Evaluation
 
 Regression models are evaluated using:
 
@@ -85,7 +83,7 @@ Regression models are evaluated using:
 - Root Mean Squared Error (RMSE): Penalizes larger prediction errors
 - $R^2$ Score (Coefficient of Determination): Proportion of variance in house prices explained by the model
 
-🔮 Future Improvements
+## 🔮 Future Improvements
 
 - Engineer geospatial features (e.g., distance to major coastal cities like San Francisco and Los Angeles).
 - Add hyperparameter tuning (GridSearchCV / RandomizedSearchCV) and XGBoost / LightGBM regressors.
