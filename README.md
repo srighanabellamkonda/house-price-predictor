@@ -39,7 +39,8 @@ house-price-predictor/
     └── house_price_prediction.ipynb
 
 
-📊 Dataset
+## 📊 Dataset
+
 This project uses the California Housing Dataset built into Scikit-learn (derived from the 1990 U.S. Census):
 
 Samples: 20,640 California census block groups
@@ -49,7 +50,7 @@ Input Features (8): MedInc (median income), HouseAge, AveRooms, AveBedrms, Popul
 Target Variable (MedHouseVal): Median house value in units of $100,000 (capped at 5.0)
 
 
-⚙️ Installation and Setup
+## ⚙️ Installation and Setup
 
    1.Clone the Repository
 
@@ -74,7 +75,7 @@ pip install -r requirements.txt
 jupyter notebook
 Open notebooks/house_price_prediction.ipynb and run all cells sequentially.
 
-📈 Model Evaluation
+## 📈 Model Evaluation
 
 Regression models are evaluated using:
 
@@ -82,7 +83,7 @@ Regression models are evaluated using:
 - Root Mean Squared Error (RMSE): Penalizes larger prediction errors
 - $R^2$ Score (Coefficient of Determination): Proportion of variance in house prices explained by the model
 
-🔮 Future Improvements
+## 🔮 Future Improvements
 
 - Engineer geospatial features (e.g., distance to major coastal cities like San Francisco and Los Angeles).
 - Add hyperparameter tuning (GridSearchCV / RandomizedSearchCV) and XGBoost / LightGBM regressors.
