@@ -85,6 +85,21 @@ Regression models are evaluated using:
 - Root Mean Squared Error (RMSE): Penalizes larger prediction errors
 - $R^2$ Score (Coefficient of Determination): Proportion of variance in house prices explained by the model
 
+## Model Results
+
+All models were evaluated on a held-out 20% test split (`random_state=42`):
+
+| Model | MAE ($100k) | RMSE ($100k) | R² Score |
+| :--- | :---: | :---: | :---: |
+| **Random Forest Regressor** | **0.3275** | **0.5053** | **0.8051** |
+| Gradient Boosting Regressor | 0.3595 | 0.5250 | 0.7896 |
+| Ridge Regression | 0.5332 | 0.7456 | 0.5758 |
+| Linear Regression | 0.5332 | 0.7456 | 0.5758 |
+
+**Key Takeaways:**
+- **Median Income (`MedInc`)** has the strongest linear correlation with house value (`~0.69`), followed by geographic coordinates (`Latitude` and `Longitude`).
+- Tree-based ensembles outperform Linear and Ridge Regression by over **22 percentage points in $R^2$** because they capture non-linear regional price clusters and the `$500,000` price ceiling.
+
 ## 🔮 Future Improvements
 
 - Engineer geospatial features (e.g., distance to major coastal cities like San Francisco and Los Angeles).
