@@ -4,7 +4,9 @@ An end-to-end Machine Learning regression project focused on predicting median h
 
 ## 📌 Project Overview
 
-Accurately estimating real estate values requires modeling non-linear relationships between location, neighborhood demographics, and property characteristics. This project compares linear and ensemble regression algorithms to predict median district housing prices (`MedHouseVal`) using Scikit-learn.
+Accurately estimating real estate values requires modeling non-linear relationships between location, neighborhood demographics, and property characteristics. 
+
+This project compares linear and ensemble regression algorithms to predict median district housing prices (`MedHouseVal`) using Scikit-learn.
 
 ## 🚀 Features
 
@@ -52,25 +54,25 @@ Target Variable (MedHouseVal): Median house value in units of $100,000 (capped a
 
 ## ⚙️ Installation and Setup
 
-   1.Clone the Repository
+1.Clone the Repository
 
 git clone https://github.com/srighanabellamkonda/house-price-predictor.git
 
-   2.Navigate to the Project Directory
+2.Navigate to the Project Directory
 
 cd house-price-predictor
 
-   3.Create and Activate a Virtual Environment
+3.Create and Activate a Virtual Environment
 
 python -m venv venv
 Activate it on Windows:
 venv\Scripts\activate
 
-   4.Install Dependencies
+4.Install Dependencies
 
 pip install -r requirements.txt
 
-   5.Run Jupyter Notebook
+5.Run Jupyter Notebook
 
 jupyter notebook
 Open notebooks/house_price_prediction.ipynb and run all cells sequentially.
